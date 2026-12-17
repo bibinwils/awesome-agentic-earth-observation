@@ -1,0 +1,23 @@
+"# Table 2. Representative Earth observation agents. ""-"" means none or not reported. SAR = synthetic aperture radar, MCP = Model Context Protocol, RAG = retrieval-augmented generation, SFT = supervised fine-tuning, RL = reinforcement learning."
+System,"Year, venue",Architecture,Action space,Learning,Memory or knowledge,Verification
+Remote Sensing ChatGPT [10],"2024, IGARSS",single agent,"model zoo (classification, land use, detection, captioning)",-,-,-
+Change-Agent [12],"2024, TGRS",single agent,Python over a change model,-,-,-
+GeoLLM-Engine agents [38],"2024, CVPR-W",single agent,over 175 Python geospatial tools,-,knowledge bases,-
+RescueADI agent [17],"2025, TGRS",planner plus summariser,"detection, segmentation, counting, routing",-,-,-
+GeoLLM-Squad [18],"2025, IGARSS",orchestrator with domain sub-agents,GeoLLM-Engine tools,-,-,-
+RS-Agent [11],"2026, Sci. China Inf. Sci.",single agent with retrieval,"dynamic toolkit, optical and SAR",-,"solution space, dual RAG",-
+Earth-Agent [15],"2026, ICLR",single agent,104 MCP tools in five kits,-,-,-
+GeoMMAgent [16],"2026, CVPR",coordinator with three agents,"retrieval, perception, reasoning",-,web retrieval,self-evaluation
+HiRS-Agent [19],"2026, ACM MM",manager and specialists,120 MCP tools,SFT plus hierarchical RL,-,step-level
+RemoteAgent [30],"2026, TGRS",agentic MLLM,MCP dense-prediction tools,GRPO,-,-
+RS-Claw [21],"2026, TGRS",single agent,hierarchical skill tree,-,-,-
+OpenEarth-Agent [22],"2026, preprint",single agent,creates tools from pre-trained models,-,knowledge bases,-
+RSure-Agent [27],"2026, preprint",framework over any agent,evidence-returning tools,offline reliability prior,-,"accept, ask, reject"
+RS-Claw-Evolution [33],"2026, TGRS",single small agent,Earth-Bench tools,SFT plus RL,failure-aware data,-
+GeoEvolver [35],"2026, preprint",multi-agent,tool parameter exploration,training-free,evolving memory bank,root-cause analysis
+GeoForge [36],"2026, preprint",single agent,context-filtered operations,training-free,three memories,safety-gated distillation
+Earth-Agent-Pro [48],"2026, preprint",planner and executor,"skills, open-world execution",SFT plus node-level GRPO,workflow memory,local repair
+Google GRA [49],"2026, preprint",single agent,domain skills,-,-,planning guidance
+OpenEarthAgent [73],"2026, preprint",single agent,GIS operations and spectral indices,"SFT on 14,538 instances",-,-
+Earth AI agent [74],"2025, preprint",Gemini planner over foundation models,"imagery, population and environment models",-,-,-
+RemoteEvolver [85],"2026, preprint",single agent with an external harness,"tools found on GitHub and Hugging Face, deployed at run time","training-free, frozen base model",skill library,tool verification before use

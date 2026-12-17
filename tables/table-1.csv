@@ -1,0 +1,16 @@
+"# Table 1. Closest existing surveys and position papers, and what this survey adds. Venues as of December 2026."
+Work,"Year, venue",Scope,Organising axis,What this survey adds
+Alipour Talemi et al. [4],"2026, WACV Workshops",agentic AI in remote sensing,single- versus multi-agent design,"benchmark catalogue, results synthesis, reporting checklist"
+Tang et al. [82],"2026, preprint (GitHub and ResearchGate)","remote sensing agents, more than 100 papers","application domain, with planning, memory and tool-use tags","evaluation-centred axes, benchmark and results synthesis, reporting checklist"
+Munir et al. [5],"2026, arXiv",position paper on EO agents,"design principles (geospatial state, verification)",broad coverage of systems; principles turned into a checkable contract schema
+Hashemi et al. [6],"2026, Preprints.org",agentic AI for all geospatial data,geospatial data types and tasks,"depth on imagery, sensors and preprocessing"
+Alheejawi and Gružauskas [7],"2026, EarthArXiv",LLM workflows for EO and the evaluation gap,"orchestration, adaptation, evaluation",catalogue of 17 benchmarks and a concrete reporting checklist
+Pan et al. [8],"2026, Preprints.org",reasoning in remote sensing,"supervised, RL and agentic paradigms","agents as the main subject, with tools, memory and verification"
+Liu and Zhuang [9],"2026, Remote Sensing (perspective)",remote sensing agents as a processing paradigm,"core agent characteristics (perception, planning, knowledge, execution, feedback)","full literature review, evaluation-centred taxonomy, benchmark catalogue and results synthesis"
+"Wu et al., LLM4GIS [77]","2026, IJGI","LLMs for GIS, with agents as one section",methods and applications,imagery-centred agents and EO benchmarks
+Felicia et al. [78],"2026, arXiv",spatial AI agents and world models,"capability, task and spatial scale",a dedicated review of agents over EO data
+Feng et al. [79],"2025, arXiv",LLM spatial intelligence across scales,"embodied, urban and Earth-science settings","EO agents with tools, verification and benchmarks"
+Li et al. [63]; Zhou et al. [64],2024,remote sensing VLMs,model families and tasks,"agents that act, not models that are prompted"
+Wang et al. [83],"2026, Preprints.org",foundation models and agents in geographic science,"perception, reasoning, action and decision stages","agent-level depth on tools, verification and benchmarks"
+Ridoy et al. [84],"2026, IJCNLP-AACL",geo-spatial and geo-temporal reasoning in LLMs and VLMs,"task, evidence, model design and reasoning strategy","agents that act on EO data, not reasoning models alone"
+This survey,2026,LLM and MLLM agents over EO data,"six axes, each tied to the evidence that tests it",-

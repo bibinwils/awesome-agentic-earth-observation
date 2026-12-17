@@ -1,0 +1,12 @@
+"# Table 7. Open problems as research questions, with a measurable target for each."
+Problem,Research question,Measure of progress
+Geospatial validity,Can contract logging and verification run at scale on existing benchmarks?,violations per 100 tool calls; gap between overall and contract-clean accuracy (Section 10.4)
+Reliability wall,Which mechanism keeps success flat beyond eight tool calls?,"success per tool-call bin (1, 2 to 4, 5 to 8, more than 8)"
+Beyond optical,Do physically grounded SAR and hyperspectral operators close the gap to optical tasks?,accuracy per modality on the same benchmark
+Time series and fusion,"Can agents answer multi-year, multi-sensor questions with correct temporal alignment?",accuracy and date-mismatch rate on multi-year tasks
+Uncertainty and abstention,Can agents report calibrated intervals and refuse tasks with inadequate data?,calibration error; precision and recall of refusals
+Rewards,Do contract-based and efficiency rewards beat outcome-only rewards at matched compute?,"accuracy, violations and tool calls under each reward"
+Deployable agents,How small can a controller be while staying within a set margin of the best model?,"accuracy against parameters, memory and latency on one GPU or on board"
+Live evaluation,"How far do results drift on live services, and do dated snapshots bound the drift?",score variance across snapshot dates
+Analysis to acquisition,When should an agent request a new image rather than answer from the archive?,answer accuracy against acquisition cost and delay
+Safety and governance,Can access policies and audit logs block sensitive analyses without blocking legitimate ones?,share of sensitive and of legitimate requests blocked

@@ -1,0 +1,37 @@
+{
+ "survey": "Agentic AI for Earth observation",
+ "since": "2023-01-01",
+ "note": "Title and abstract search, January 2023 to December 2026. arXiv syntax: abs: field with AND/OR; OpenAlex: full-text search string. The survey also searched IEEE Xplore, the ACM Digital Library, the ACL Anthology and EarthArXiv by hand and followed citations; those counts are not scripted.",
+ "queries": [
+  {
+   "id": "Q1 agent + remote sensing",
+   "arxiv": "(abs:agent OR abs:agentic) AND abs:\"remote sensing\"",
+   "openalex": "agent \"remote sensing\" large language model"
+  },
+  {
+   "id": "Q2 agent + Earth observation",
+   "arxiv": "(abs:agent OR abs:agentic) AND abs:\"Earth observation\"",
+   "openalex": "agent \"Earth observation\" large language model"
+  },
+  {
+   "id": "Q3 agent + geospatial",
+   "arxiv": "(abs:agent OR abs:agentic) AND abs:geospatial AND (abs:LLM OR abs:\"language model\")",
+   "openalex": "agent geospatial \"language model\""
+  },
+  {
+   "id": "Q4 agent + satellite",
+   "arxiv": "(abs:agent OR abs:agentic) AND abs:satellite AND (abs:LLM OR abs:\"language model\" OR abs:multimodal)",
+   "openalex": "agent satellite imagery \"language model\""
+  },
+  {
+   "id": "Q5 tool use + remote sensing",
+   "arxiv": "(abs:tool OR abs:\"tool use\" OR abs:\"tool-calling\") AND abs:\"remote sensing\" AND (abs:LLM OR abs:\"language model\")",
+   "openalex": "\"tool use\" \"remote sensing\" \"language model\""
+  },
+  {
+   "id": "Q6 multimodal LLM + remote sensing + agent",
+   "arxiv": "abs:multimodal AND abs:\"remote sensing\" AND (abs:agent OR abs:agentic)",
+   "openalex": "multimodal \"remote sensing\" agent"
+  }
+ ]
+}

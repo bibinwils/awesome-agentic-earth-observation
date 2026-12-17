@@ -1,0 +1,9 @@
+"# Table 6. Proposed contract fields and the check a verifier applies to each. Thresholds, such as the allowed time gap, are task parameters set by the benchmark."
+Field,Example value,Verifier check
+Coordinate reference system (CRS),EPSG:32643,"inputs of a binary operation share a CRS; areas and distances are computed in a projected CRS, not in degrees"
+Ground sampling distance (GSD),10 m,"inputs of a pixel-wise operation share a GSD, or a resampling step is logged"
+Resampling method,nearest,"categorical layers use nearest-neighbour or mode resampling, never bilinear or cubic"
+Units and scale,"reflectance, scale factor 0.0001",indices use scaled reflectance; areas and lengths carry units
+Acquisition time,UTC time stamp per scene,scenes compared as simultaneous fall within the task's allowed gap
+Sensor and band semantics,"Sentinel-2 B04 (red), B08 (NIR)",an index uses the bands its formula names for that sensor
+Valid-data mask,cloud and no-data masks,statistics exclude masked pixels; the masked fraction is logged

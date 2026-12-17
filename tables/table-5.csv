@@ -1,0 +1,11 @@
+"# Table 5. Reported effect of adding training, memory, verification or harness evolution to a fixed setup. Rows show the size of effect a mechanism can give in its own paper; they are not a ranking."
+Method,Mechanism added,Benchmark,Reported effect,Source
+HiRS-Agent,"SFT plus hierarchical RL, Qwen3-4B","Earth-Bench, two modes",15.73 to 43.95% and 10.08 to 45.56%,[19]
+Earth-Agent-Pro,"planner and executor adapters, Qwen3.5-9B",Earth-Bench-Pro,38.31 to 50.00% judge-scored,[48]
+EO-Gym-4B,"SFT on 9,078 trajectories",EO-Gym,Pass@3 0.49 to 0.74,[43]
+CangLing-KnowFlow,"procedural memory from 1,008 workflows",KnowFlow-Bench,task success at least 4% above Reflexion on complex tasks; 13 backbones evaluated,[37]
+RSMeM,"episodic memory, DeepSeek-V3.2",Earth-Bench,"accuracy 51.82 to 57.89%, under 1% more tokens",[34]
+GeoEvolver,experience memory,"ThinkGeo, Earth-Bench (as Earth-Agent), GeoPlan-bench",about 12% average gain in task success across backbones,[35]
+SR2A,hierarchical verification and recovery,ThinkGeo,step success 8.0 points higher; 68.9% of failed steps recovered,[28]
+RSure-Agent,observation verification with a reliability prior,"three agent benchmarks, including Earth-Bench",error propagation 21.3 to 25.9 points lower; 25.9% fewer tool calls,[27]
+RemoteEvolver,"tool search and skill library, frozen model","Earth-Bench, OpenEarthAgent-Bench","8.18 points with full tools, 23.86 with missing tools",[85]
