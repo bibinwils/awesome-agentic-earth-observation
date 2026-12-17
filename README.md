@@ -152,3 +152,7 @@ Corrections, missing papers and new results are welcome as issues or pull reques
 
 - [55] J. Wei et al., Chain-of-thought prompting elicits reasoning in large language models, NeurIPS 2022.
 - [58] Y. Cong et al., SatMAE: Pre-training transformers for temporal and multi-spectral satellite imagery, NeurIPS 2022.
+
+## License
+
+Released under the MIT License. See [LICENSE](LICENSE).
