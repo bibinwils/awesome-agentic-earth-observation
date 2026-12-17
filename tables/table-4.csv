@@ -1,6 +1,6 @@
-# Table 4. Earth-Bench Auto-Planning accuracy as reported in one paper's comparison [33].
+# Table 4. Earth-Bench Auto-Planning accuracy as reported in one paper's comparison [30].
 System,Controller,Trained for EO?,Accuracy (%),Source
-Earth-Agent baseline,GPT-5,no,71.6,[33]
-RS-Claw-Evolution,Qwen3-4B,SFT + RL,65.9,[33]
-Earth-Agent baseline,DeepSeek-V3.1,no,60.8,[33]
-Earth-Agent baseline,Qwen3-32B,no,43.8,[33]
+Earth-Agent baseline,GPT-5,no,71.6,[30]
+RS-Claw-Evolution,Qwen3-4B,SFT + RL,65.9,[30]
+Earth-Agent baseline,DeepSeek-V3.1,no,60.8,[30]
+Earth-Agent baseline,Qwen3-32B,no,43.8,[30]

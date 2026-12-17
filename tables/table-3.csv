@@ -1,19 +1,19 @@
 # Table 3. Benchmarks and environments for EO agents.
 Benchmark,Year,Scale,Tools,What is scored,Notable finding
-GeoLLM-Engine [38],2024,"over 500K tasks, 1.1M images",over 175,"task success, tool correctness","above 95% single-tool success, below 70% beyond 8 calls"
-GeoLLM-QA [39],2024,"1,000 UI tasks",platform UI,"success, correctness rate",UI-grounded tasks expose planning gaps
-Earth-Bench [15],2026,"248 tasks, 13,729 images, about 5.4 steps per task",104,"answer accuracy, tool-call and step metrics; Auto-Planning and Instruction-Following modes",Lite subset of 60 tasks used widely
-ThinkGeo [40],2025,"486 tasks, 1,778 steps",14,step-by-step and final accuracy,GPT-4o error rate 44.46%; SAR accuracy below 6% for all models
-UnivEARTH [41],2026,408 questions,code (Earth Engine),answer accuracy,"40.0% accuracy, over 44% code failures; about 60% with Reflexion"
-GeoBenchX [42],2025,"multi-step GIS tasks, including unsolvable ones",GIS tools,"LLM-judged solution quality, refusal",models differ widely on refusal
-EO-Gym [43],2026,"660K files, 6 task families",35,"Pass@k, trajectory quality",trained 4B model: Pass@3 0.49 to 0.74
-PhiLiveBench [44],2026,261 tasks,live data services,graded score 0 to 2,best agent 0.856
-TerraBench [45],2026,"403 tasks, 24,500 steps, 3 tracks",varied,"track-wise success, process-level tool-use metrics",long-horizon tasks remain hard
-GeoDisaster [46],2026,"2,921 instances, 43 question types",18,answer and contract-checked steps,used to train agents with contract-checked rewards
-GeoMMBench [16],2026,"1,053 multimodal geoscience questions",agent toolset,answer accuracy,multi-agent system beats single MLLMs
-KnowFlow-Bench [37],2025,324 workflows,workflow tools,workflow success,evaluated with 13 backbones
-AgentEOS-Bench [47],2026,satellite scheduling at 6 scales,scheduler tools,schedule quality,planning rather than perception
-"GeoExpertQueries, GeoKTools [49]",2026,expert queries; tool tests,"models, maps, data","answer quality, tool use",industrial planner baseline
-Earth-Bench-Pro [48],2026,744 questions from 248 task cores,"skills, open-world execution","judge-scored accuracy, tool order, argument grounding",adapter tuning lifts Qwen3.5-9B from 38.31% to 50.00%
-GISAgentBench [75],2026,"349 tasks from GIS Stack Exchange, 6 areas",not reported,exact output match with tolerance,best agent 32.7% under strict scoring
-GeoNatureAgent [76],2026,"93 tasks, 18 categories",16 API tools,"accuracy over 3 seeds, cost per case",best model 60.8%; open-weight models hold most of the cost-accuracy frontier
+GeoLLM-Engine [35],2024,"over 500K tasks, 1.1M images",over 175,"task success, tool correctness","above 95% single-tool success, below 70% beyond 8 calls"
+GeoLLM-QA [36],2024,"1,000 UI tasks",platform UI,"success, correctness rate",UI-grounded tasks expose planning gaps
+Earth-Bench [14],2026,"248 tasks, 13,729 images, about 5.4 steps per task",104,"answer accuracy, tool-call and step metrics; Auto-Planning and Instruction-Following modes",Lite subset of 60 tasks used widely
+ThinkGeo [37],2025,"486 tasks, 1,778 steps",14,step-by-step and final accuracy,GPT-4o error rate 44.46%; SAR accuracy below 6% for all models
+UnivEARTH [38],2026,408 questions,code (Earth Engine),answer accuracy,"40.0% accuracy, over 44% code failures; about 60% with Reflexion"
+GeoBenchX [39],2025,"multi-step GIS tasks, including unsolvable ones",GIS tools,"LLM-judged solution quality, refusal",models differ widely on refusal
+EO-Gym [40],2026,"660K files, 6 task families",35,"Pass@k, trajectory quality",trained 4B model: Pass@3 0.49 to 0.74
+PhiLiveBench [41],2026,261 tasks,live data services,graded score 0 to 2,best agent 0.856
+TerraBench [42],2026,"403 tasks, 24,500 steps, 3 tracks",varied,"track-wise success, process-level tool-use metrics",long-horizon tasks remain hard
+GeoDisaster [43],2026,"2,921 instances, 43 question types",18,answer and contract-checked steps,used to train agents with contract-checked rewards
+GeoMMBench [15],2026,"1,053 multimodal geoscience questions",agent toolset,answer accuracy,multi-agent system beats single MLLMs
+KnowFlow-Bench [34],2025,324 workflows,workflow tools,workflow success,evaluated with 13 backbones
+AgentEOS-Bench [44],2026,satellite scheduling at 6 scales,scheduler tools,schedule quality,planning rather than perception
+"GeoExpertQueries, GeoKTools [46]",2026,expert queries; tool tests,"models, maps, data","answer quality, tool use",industrial planner baseline
+Earth-Bench-Pro [45],2026,744 questions from 248 task cores,"skills, open-world execution","judge-scored accuracy, tool order, argument grounding",adapter tuning lifts Qwen3.5-9B from 38.31% to 50.00%
+GISAgentBench [72],2026,"349 tasks from GIS Stack Exchange, 6 areas",not reported,exact output match with tolerance,best agent 32.7% under strict scoring
+GeoNatureAgent [73],2026,"93 tasks, 18 categories",16 API tools,"accuracy over 3 seeds, cost per case",best model 60.8%; open-weight models hold most of the cost-accuracy frontier

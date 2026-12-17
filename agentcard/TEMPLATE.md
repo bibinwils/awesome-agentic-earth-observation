@@ -10,7 +10,7 @@ Copy this file to `agentcard/entries/<system-name>.md`, fill in every answer, an
 
 - [ ] Controller model, size and version, and whether it was trained for EO (none, SFT, RL, memory only).
   - Answer: 
-- [ ] Tool library: number of tools, how they are exposed (function calls, code, MCP [61]), and whether tools are real or simulated.
+- [ ] Tool library: number of tools, how they are exposed (function calls, code, MCP [58]), and whether tools are real or simulated.
   - Answer: 
 - [ ] Environment type: frozen, executable on a snapshot, or live (with the snapshot date).
   - Answer: 
@@ -28,9 +28,9 @@ Copy this file to `agentcard/entries/<system-name>.md`, fill in every answer, an
 
 - [ ] Rate of geospatial contract violations: coordinate system mismatch, resolution mismatch, wrong units, date mismatch, ignored masks. Report how they were detected; Section 10.4 gives a contract definition and a verifier procedure.
   - Answer: 
-- [ ] Rate of silent tool errors reaching the final answer, if measured [27].
+- [ ] Rate of silent tool errors reaching the final answer, if measured [26].
   - Answer: 
-- [ ] Refusal rate on unanswerable tasks, and accuracy of the refusals [42].
+- [ ] Refusal rate on unanswerable tasks, and accuracy of the refusals [39].
   - Answer: 
 
 ## D. Cost
