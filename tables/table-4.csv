@@ -1,6 +1,7 @@
-# Table 4. Earth-Bench Auto-Planning accuracy as reported in one paper's comparison [30].
+"# Table 4. Earth-Bench Auto-Planning accuracy as reported in one paper's comparison [30], on 176 Earth-Bench tasks held out from training; 12 other Earth-Bench tasks were used to build the training data. Baselines are prompt-only and call tools through code."
 System,Controller,Trained for EO?,Accuracy (%),Source
-Earth-Agent baseline,GPT-5,no,71.6,[30]
+Prompt-only baseline,GPT-5,no,71.6,[30]
 RS-Claw-Evolution,Qwen3-4B,SFT + RL,65.9,[30]
-Earth-Agent baseline,DeepSeek-V3.1,no,60.8,[30]
-Earth-Agent baseline,Qwen3-32B,no,43.8,[30]
+Prompt-only baseline,DeepSeek-V3.1,no,60.8,[30]
+Prompt-only baseline,Qwen3-32B,no,43.8,[30]
+Prompt-only baseline,Qwen3-4B-Instruct,no,31.8,[30]

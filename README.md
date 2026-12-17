@@ -22,10 +22,10 @@ The survey proposes EO-AgentCard, a reporting checklist for accuracy, geospatial
 | [table-1](tables/table-1.csv) | Table 1. Closest existing surveys and position papers, and what this survey adds. Venues as of December 2026. | 13 |
 | [table-2](tables/table-2.csv) | Table 2. Representative Earth observation agents. "-" means none or not reported. SAR = synthetic aperture radar, MCP = Model Context Protocol, RAG = retrieval-augmented generation, SFT = supervised fine-tuning, RL = reinforcement learning. | 21 |
 | [table-3](tables/table-3.csv) | Table 3. Benchmarks and environments for EO agents. | 17 |
-| [table-4](tables/table-4.csv) | Table 4. Earth-Bench Auto-Planning accuracy as reported in one paper's comparison [30]. | 4 |
-| [table-5](tables/table-5.csv) | Table 5. Reported effect of adding training, memory, verification or harness evolution to a fixed setup. Rows show the size of effect a mechanism can give in its own paper; they are not a ranking. | 8 |
-| [table-6](tables/table-6.csv) | Table 6. Proposed contract fields and the check a verifier applies to each. Thresholds, such as the allowed time gap, are task parameters set by the benchmark. | 7 |
-| [table-7](tables/table-7.csv) | Table 7. Open problems as research questions, with a measurable target for each. | 10 |
+| [table-4](tables/table-4.csv) | Table 4. Earth-Bench Auto-Planning accuracy as reported in one paper's comparison [30], on 176 Earth-Bench tasks held out from training; 12 other Earth-Bench tasks were used to build the training data. Baselines are prompt-only and call tools through code. | 5 |
+| [table-5](tables/table-5.csv) | Table 5. Reported effect of adding training, memory, verification or harness evolution to a fixed setup. Rows show the size of effect a mechanism can give in its own paper; they are not a ranking. | 9 |
+| [table-6](tables/table-6.csv) | Table 6. Proposed contract fields and the check a verifier applies to each. Thresholds, such as the allowed time gap, are task parameters set by the benchmark. | 8 |
+| [table-7](tables/table-7.csv) | Table 7. Open problems as research questions, with a measure of progress for each. | 10 |
 
 ## Reproducing the search counts
 
@@ -60,19 +60,19 @@ Corrections, missing papers and new results are welcome as issues or pull reques
 - [7] J. Pan, L. Yao, Z. Zhang, Y. Zheng, J. Li, X. He, W. Xu, Y. Fu, F. Liu, Z. Liu, J. Yin and X. Huang, From perception to reasoning in remote sensing: A survey and outlook, Preprints.org, 2026, doi 10.20944/preprints202608.1840.v1. [DOI](https://doi.org/10.20944/preprints202608.1840.v1)
 - [8] P. Liu and R. Zhuang, Remote sensing agent: Reshaping the paradigm of remote sensing information processing, Remote Sensing, 18(12), 1980, 2026, doi 10.3390/rs18121980. [DOI](https://doi.org/10.3390/rs18121980)
 - [10] W. Xu et al., RS-Agent: Automating remote sensing tasks through intelligent agents, Science China Information Sciences, 2026, arXiv 2406.07089. [arXiv](https://arxiv.org/abs/2406.07089)
-- [13] Hu et al., RingMo-Agent: A unified remote sensing foundation model for multi-platform and multi-modal reasoning, IEEE TPAMI, 2026, arXiv 2507.20776. [arXiv](https://arxiv.org/abs/2507.20776)
+- [13] Hu et al., RingMo-Agent: A unified remote sensing foundation model for multi-platform and multi-modal reasoning, arXiv 2507.20776, 2026. [arXiv](https://arxiv.org/abs/2507.20776)
 - [14] P. Feng et al., Earth-Agent: Unlocking the full landscape of Earth observation with agents, ICLR 2026, arXiv 2509.23141. [arXiv](https://arxiv.org/abs/2509.23141)
 - [15] Aoran Xiao et al., GeoMMBench and GeoMMAgent: Toward expert-level multimodal intelligence in geoscience and remote sensing, CVPR 2026, arXiv 2604.08896. [arXiv](https://arxiv.org/abs/2604.08896)
 - [18] Boyang Mu, Zhiwei Wei, Mugen Peng and Wenjia Xu, HiRS-Agent: A hierarchical multi-agent system for reliable long-horizon remote sensing task solving, ACM Multimedia 2026, arXiv 2608.30672. [arXiv](https://arxiv.org/abs/2608.30672)
 - [19] Z. Sun, Y. Zhou and J. Yang, An LLM-based multi-agent system for remote sensing analysis (ExpertsRS), Big Earth Data, 2026, doi 10.1080/20964471.2025.2600178. [DOI](https://doi.org/10.1080/20964471.2025.2600178)
-- [20] Liangtian Liu et al., RS-Claw: Progressive active tool exploration via hierarchical skill trees for remote sensing agents, IEEE TGRS, 2026, arXiv 2605.13391. [arXiv](https://arxiv.org/abs/2605.13391)
+- [20] Liangtian Liu et al., RS-Claw: Progressive active tool exploration via hierarchical skill trees for remote sensing agents, arXiv 2605.13391, 2026. [arXiv](https://arxiv.org/abs/2605.13391)
 - [21] Sijie Zhao et al., OpenEarth-Agent: From tool calling to tool creation for open-environment Earth observation, arXiv 2603.22148, 2026. [arXiv](https://arxiv.org/abs/2603.22148)
 - [22] Zeyuan Wang, D. Hou, C. Yang et al., Bidirectional semantic complementary tool retrieval for remote sensing agents, arXiv 2606.07538, 2026. [arXiv](https://arxiv.org/abs/2606.07538)
 - [23] Fengxiang Wang et al., Beyond zooming: Learning multi-tool visual reasoning for ultra-high-resolution remote sensing (GeoLens), arXiv 2607.25993, 2026. [arXiv](https://arxiv.org/abs/2607.25993)
 - [26] Fuyuan Liu et al., RSure-Agent: Reliable use of tool observations for remote sensing agents, arXiv 2610.04836, 2026. [arXiv](https://arxiv.org/abs/2610.04836)
-- [27] Liang Yao et al., RemoteAgent: Bridging vague human intents and Earth observation with RL-based agentic MLLMs, IEEE TGRS, 2026, arXiv 2604.07765. [arXiv](https://arxiv.org/abs/2604.07765)
+- [27] Liang Yao et al., RemoteAgent: Bridging vague human intents and Earth observation with RL-based agentic MLLMs, arXiv 2604.07765, 2026. [arXiv](https://arxiv.org/abs/2604.07765)
 - [29] Q. Li, K. Chen, Y. Han and X. Xu, Crop-tool-augmented active perception with reinforcement learning for high-resolution remote sensing visual question answering, Remote Sensing, 18(14), 2288, 2026, doi 10.3390/rs18142288. [DOI](https://doi.org/10.3390/rs18142288)
-- [30] Kai Ouyang et al., RS-Claw-Evolution: Environment-feedback-driven evolution for lightweight remote sensing agents in long-horizon tasks, IEEE TGRS, 2026, arXiv 2609.22258. [arXiv](https://arxiv.org/abs/2609.22258)
+- [30] Kai Ouyang et al., RS-Claw-Evolution: Environment-feedback-driven evolution for lightweight remote sensing agents in long-horizon tasks, arXiv 2609.22258, 2026. [arXiv](https://arxiv.org/abs/2609.22258)
 - [31] Bingxian Wu et al., RSMeM: Knowledge-enhanced memory evolution for remote sensing agents with systematic evaluation, arXiv 2607.24772, 2026. [arXiv](https://arxiv.org/abs/2607.24772)
 - [32] Pengyu Dai et al., Experience-driven multi-agent systems are training-free context-aware Earth observers (GeoEvolver), arXiv 2602.02559, 2026. [arXiv](https://arxiv.org/abs/2602.02559)
 - [33] Xin Xiao et al., GeoForge: Non-parametric self-evolving agents for Earth-observation reasoning, arXiv 2608.10494, 2026. [arXiv](https://arxiv.org/abs/2608.10494)

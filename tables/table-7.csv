@@ -1,4 +1,4 @@
-"# Table 7. Open problems as research questions, with a measurable target for each."
+"# Table 7. Open problems as research questions, with a measure of progress for each."
 Problem,Research question,Measure of progress
 Geospatial validity,Can contract logging and verification run at scale on existing benchmarks?,violations per 100 tool calls; gap between overall and contract-clean accuracy (Section 10.4)
 Reliability wall,Which mechanism keeps success flat beyond eight tool calls?,"success per tool-call bin (1, 2 to 4, 5 to 8, more than 8)"
