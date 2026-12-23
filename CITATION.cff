@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the paper below."
+title: "Agentic AI for Earth Observation: A Survey of Tools, Verification, Learning and Evaluation"
+type: dataset
+authors:
+  - family-names: Wilson
+    given-names: Bibin
+repository-code: "https://github.com/bibinwils/awesome-agentic-earth-observation"
+license: MIT
+preferred-citation:
+  type: generic
+  title: "Agentic AI for Earth Observation: A Survey of Tools, Verification, Learning and Evaluation"
+  authors:
+    - family-names: Wilson
+      given-names: Bibin
+  year: 2026
+  month: 12
+  doi: "10.22541/essoar.15014626/v1"
+  url: "https://doi.org/10.22541/essoar.15014626/v1"
+  publisher:
+    name: "ESS Open Archive"
+  notes: "Preprint"

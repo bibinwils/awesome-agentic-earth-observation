@@ -1,5 +1,7 @@
 # Agentic AI for Earth Observation: A Survey of Tools, Verification, Learning and Evaluation
 
+**Paper:** [https://doi.org/10.22541/essoar.15014626/v1](https://doi.org/10.22541/essoar.15014626/v1) (preprint, ESS Open Archive, 21 December 2026) | [How to cite](#citation)
+
 Companion repository for the survey *Agentic AI for Earth Observation: A Survey of Tools, Verification, Learning and Evaluation* by Dr Bibin Wilson (2026). It holds the paper list, every table of the survey in machine-readable form, the figures and the search queries.
 
 ## Contents
@@ -41,12 +43,20 @@ Corrections, missing papers and new results are welcome as issues or pull reques
 
 ## Citation
 
-```
+If this survey or repository helps your work, please cite the paper:
+
+> Wilson, B. (2026). *Agentic AI for Earth Observation: A Survey of Tools, Verification, Learning and Evaluation*. ESS Open Archive. https://doi.org/10.22541/essoar.15014626/v1
+
+```bibtex
 @misc{wilson2026agentic,
   title  = {{Agentic AI for Earth Observation: A Survey of Tools, Verification, Learning and Evaluation}},
-  author = {Bibin Wilson},
+  author = {Wilson, Bibin},
   year   = {2026},
-  url    = {https://github.com/bibinwils/awesome-agentic-earth-observation}
+  month  = dec,
+  howpublished = {ESS Open Archive},
+  note   = {Preprint},
+  doi    = {10.22541/essoar.15014626/v1},
+  url    = {https://doi.org/10.22541/essoar.15014626/v1}
 }
 ```
 
